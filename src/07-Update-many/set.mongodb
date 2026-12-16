@@ -1,0 +1,33 @@
+use("sample_training")
+db.zips.find({city: "CLEVELAND"}).count()
+
+db.zips.updateMany(
+    { city: "CLEVELAND"},
+    {
+        $set: {
+            myAttr: "Hola"
+        }
+    }
+)
+
+//  RENAME
+
+db.zips.updateMany(
+    {city: "CLEVELAND"},
+    {
+        $rename:{
+            myAttr: "my_data"
+        }
+    }
+)
+
+// UN SET
+
+db.zips.updateMany(
+    {city: "CLEVELAND"},
+    {
+        $unset:{
+            my_data: " "
+        }
+    }
+)

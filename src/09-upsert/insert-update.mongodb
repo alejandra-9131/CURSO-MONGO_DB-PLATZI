@@ -1,0 +1,7 @@
+use("platzi_store")
+
+db.iot.insertOne({
+    sensor:"A001",
+    date: "2022-01003",
+    reading:[1212]
+})

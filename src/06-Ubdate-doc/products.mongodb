@@ -1,0 +1,31 @@
+use("platzy_store")
+db.products.drop()
+
+db.products.insertMany([
+    {
+        _id: 1,
+        name: "Products 1",
+        price: 100
+    },
+
+    {
+        _id: 2,
+        name: "Products 2",
+        price: 20
+    },
+
+    {
+        _id: 3,
+        name: "Products 3",
+        price: 120
+    },
+
+    {
+        _id: 4,
+        name: "Products 4",
+        price: 1203
+    }
+
+])
+
+db.products.find()
