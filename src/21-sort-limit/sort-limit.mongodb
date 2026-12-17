@@ -1,0 +1,5 @@
+use("sample_training")
+db.zips
+  .find({pop: {$gte: 100}})
+  .sort({ por: 1})
+  .limit(2)

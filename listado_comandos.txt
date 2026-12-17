@@ -97,3 +97,13 @@ $and => que cumpla las dos o más condiciones dadas.
 $or => los que cumplan al menos una condición.
 $nor => los que no cumplan con ninguna condición.
 $not => excluye un elemento en especifico y no tiene forma de array
+
+
+------------------------------------------------------------
+ORDENAR Y LIMITAR
+------------------------------------------------------------
+sort() => para ordenar los doc, con un 1 de menor a mayor o de la A a la Z y con un -1 al contrario ( 10-0, Z-A).
+
+.limit() => Limita la cantidad de doc que queremos traer, ej: .limit(3) trae 3 docs.
+
+.skip() => indica desde que posición nos traera los doc, ej: en una lista del 1 al 10; .skip(3) nos da los doc desde el 4 hasta el 10.
