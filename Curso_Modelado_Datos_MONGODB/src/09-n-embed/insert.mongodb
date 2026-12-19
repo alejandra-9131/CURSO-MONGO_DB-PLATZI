@@ -1,0 +1,14 @@
+use("platzi_store")
+
+db.orders.insertOne({
+  user_Id: ObjectId('6b269bd1df5d22e22a2976b8'),
+  date : '20-12-2026',
+  items: [
+    {name:'Juguete',
+      price: 150,
+      qty: 5
+    },
+  ]
+})
+
+
