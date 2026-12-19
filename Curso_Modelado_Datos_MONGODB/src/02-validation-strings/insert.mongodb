@@ -1,6 +1,8 @@
 use("platzi_store")
 
 db.users.insertOne({
+  //name: "Alejandra",
   last_name: "Molina",
-  email: "alejandra.9131@gmail.com"
+  email: "alejandra.9131@gmail.com",
+  password: "----"
 })

@@ -1,0 +1,10 @@
+use("platzi_store")
+
+db.products.insertOne({
+ name: "Camiseta",
+  size: [ 'S',  'M'],
+  category: {
+    name: 'name category',
+    image: 'imagen'
+  }
+})
