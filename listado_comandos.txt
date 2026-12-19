@@ -119,3 +119,8 @@ sort() => para ordenar los doc, con un 1 de menor a mayor o de la A a la Z y con
 - updateMary: Modifica Distintos documentos pero que cumplen un mismo filtro
 - findAndModify : Va a tomar el documento y va a generar uno nuevo con los valores que se hayan colocado
 - deleteOne:  Sirve para eliminar un solo documento (el primero que coincida con el filtro indicado).
+
+
+============================================================
+        CURSO MODELADO DE DATOS
+============================================================
