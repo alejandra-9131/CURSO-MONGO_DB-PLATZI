@@ -1,0 +1,15 @@
+use("platzi_store")
+
+db.store.findOne({storeId: 'ST001'})
+db.store.detail.findOne({storeId: 'ST001'})
+
+db.store.aggregate([
+  {
+      $lookup: {
+        from: 'store.detail',
+        localField: 'storeId',
+        foreignField: 'storeId',
+        as: 'detail'
+      }
+  }
+])

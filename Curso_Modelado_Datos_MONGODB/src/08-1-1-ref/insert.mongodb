@@ -1,0 +1,16 @@
+use("platzi_store")
+
+db.store.insertOne({
+  storeId: 'ST001',
+  name: 'Tenda Graslink',
+  address: 'cra 45 78-41'
+})
+
+db.store.detail.insertOne({
+  storeId: 'ST001',
+  description: 'Aqui es la descripcion del producto',
+  manager: {
+    email: 'aleja@gmail.com',
+    cellphone:'3225241277'
+  }
+})

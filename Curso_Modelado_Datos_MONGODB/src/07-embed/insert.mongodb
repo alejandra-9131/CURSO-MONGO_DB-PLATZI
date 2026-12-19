@@ -1,0 +1,18 @@
+use("platzi_store")
+
+db.users.insertOne({
+  email: "martin.1307@gmail.com",
+  password: 'Martin.1307',
+  role: 'customer',
+  social_accounts: ['twitter', 'facebbok'],
+  address: {
+    street: 'cr 547',
+    city: 'Medellín',
+    zip: '55011'
+  },
+   shipping_address: {
+    street: 'cr 54-78',
+    city: 'Medellín',
+    zip: '13021'
+  }
+})
